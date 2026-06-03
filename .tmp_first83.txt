@@ -1,0 +1,1134 @@
+
+
+===== PAGE 1 =====
+STATISTIQUE DESCRIPTIVE
+Ecole des Sciences de l’Information  (ESI)                               Année universitaire 2025-2026
+Tronc commun
+Cours de statistique descriptive Assuré par  F. BOUDCHCH  
+« sur le support du cours de Pr. B. Ettaki »
+
+
+===== PAGE 2 =====
+Première partie: 
+STATISTIQUE UNIDIMENSIONNELLE
+
+===== PAGE 3 =====
+Introduction
+❑La statistique désigne l'ensemble des méthodes mathématiques 
+relatives à la collecte, à la présentation, à l'analyse et à l'utilisation des 
+données numériques. 
+❑Permet l’aide à la décision dans des domaines scientifiques, 
+économiques, sciences sociales ou des affaires
+
+===== PAGE 4 =====
+❑Le statisticien a pour taches de:
+• collecter des données
+• construire des graphiques, 
+• Déterminer des caractéristiques centrale 
+• calculer des caractéristiques de dispersion.
+
+===== PAGE 5 =====
+❑Statistique descriptive: L'organisation, la description et la 
+présentation des données sous forme de tableaux ou de graphiques.
+❑Statistique Inférentielle: L'interprétation et les conclusions que l'on
+• peut tirer d'un ensemble de données.
+
+===== PAGE 6 =====
+Chapitre I
+Tableaux et représentations graphiques des données
+statistiques
+
+===== PAGE 7 =====
+Il existe plusieurs niveaux de description statistique
+(représentations des données):
+1- Présentation brute de données appelée série brute;
+2- Présentation par un tableau numérique (distribution
+statistique);
+3- Représentations graphiques;
+4- Résumés numériques fournis par des indicateurs
+numériques.
+7
+
+===== PAGE 8 =====
+• Toute étude statistique concerne un ensemble  appelé Ω population 
+dont les éléments sont appelés des individus.
+• Une population c'est l'ensemble d'individus ou d'objets qui possèdent 
+un ou plusieurs caractères spécifiques en commun.
+• Une population statistique est dite finie si l'on peut déterminer avec 
+précision le nombre d'individus qui la composent sinon elle est dite 
+infinie.
+• L'étude statistique consiste en l'analyse d'une variable X appelé parfois 
+caractère qui sert à décrire l'aspect d'une population objet de l'étude. 
+On distigue deux types de variables : qualitatives et quantitatives.
+
+===== PAGE 9 =====
+• L'étude statistique consiste en l'analyse d'une variable X appelé parfois 
+caractère qui sert à décrire l'aspect d'une population objet de l'étude. 
+On distingue deux types de variables : qualitatives et quantitatives.
+• Une variable X est dite qualitative si les valeurs prises sont des mots 
+ou des lettres.
+• Une variable X est dite quantitative si les valeurs prises sont des 
+nombres réels.
+
+===== PAGE 10 =====
+10
+
+===== PAGE 11 =====
+11
+• Si X est qualitative, ces valeurs sont des  symboles abstraites
+ et non pas des nombres.
+Exemple:
+Considérons la série statistique relative à 20 employés, 
+de la Direction de Planification (DP) du Haut 
+Commissariat au Plan  (HCP) selon leur état civil:
+X:  Etat civil
+ M: { C, M,D,V}
+Tableau: Série statistique de l’état civil de 20 employés  de la DP du HCP 
+
+===== PAGE 12 =====
+12
+• Exemple: 
+  On enquête sur le nombre d’enfants dans un échantillon de 20 
+familles.
+
+===== PAGE 13 =====
+13
+X:  Nombre d’enfants par ménage
+ M: { 0,1,2,3,4}
+Tableau: Série statistique du nombre d’enfants pour n=  20 familles
+Exemple: 
+X= Chiffre d’Affaire (CA) d’une entreprise
+
+===== PAGE 14 =====
+II- Distribution statistique pour une seule variable 
+II-1- Variable qualitative
+Définition: Une distribution statistique est une 
+représentation des données collectées dans un tableau 
+où figurent:
+- Les valeurs ou modalités que peut prendre la variable; 
+- Les effectifs, les fréquences relatives.
+14
+
+===== PAGE 15 =====
+• On appelle effectif ou fréquence absolue, noté      , d’une modalité 
+ou d’une valeur distincte, le nombre de fois que cette modalité (ou 
+valeur distinct) apparaît.  
+• On appelle fréquence relative, notée     , d’une modalité ou d’une 
+valeur distincte, est l’effectif divisé par le nombre d’unités 
+d’observation  n (effectif total):
+                                              
+   
+in
+if
+10  if
+1
+1
+=
+=
+k
+i
+if
+k
+if
+ix
+15
+                                              
+   représente  la proportion d’individu qui ont la modalité
+               
+avec étant le nombre de modalités
+(ou valeurs distinctes)
+et ,
+
+===== PAGE 16 =====
+Exemple: Variable qualitative nominale
+Considérons la série statistique relative à 20 employés, 
+de la DP du HCP, selon leur état civil:
+16
+Q: Présenter la distribution numérique de cette série statistique 
+Tableau: Série statistique de l’état civil de 20 employés  de la DP du HCP 
+
+===== PAGE 17 =====
+Réponse
+17
+C 9 0,45
+M 7 0,35
+D 2 0,1
+V 2 0,1
+Total
+Tableau: Distribution statistique de l’état civil de 20 employés de la DP du HCP 
+
+===== PAGE 18 =====
+18
+Exemple: Variable qualitative ordinale
+On interroge 30 employés, tirés au hasard, sur leur 
+dernier diplôme obtenu.
+X:  Niveau de scolarité
+M: { Sans diplôme, (Sans.dip), Primaire (Prim), Secondaire 
+(Secon), qualification (Qual), supérieur (Sup)}
+Tableau: Série statistique du dernier diplôme obtenu de 30 employés  
+
+===== PAGE 19 =====
+Réponse
+19
+Tableau: Distribution statistique du dernier diplôme des 30 employés  
+
+
+===== PAGE 20 =====
+20
+
+
+===== PAGE 21 =====
+• Fréquence  relative cumulée est définie par:
+              
+ix
+
+=
+=
+i
+j
+ji fF
+1
+X
+21
+et présente la proportion des individus ayant la valeur 
+du caractère     inférieur ou égale à       ;
+            
+Les fréquences relatives et les fréquences cumulées sont 
+souvent exprimées ont pourcentage:
+100= ii fp
+comme donc
+
+=
+=
+k
+i
+if
+1
+1
+
+=
+=
+k
+i
+ip
+1
+100
+
+===== PAGE 22 =====
+22
+Tableau: Distribution statistique du dernier diplôme des 30 employés  
+
+===== PAGE 23 =====
+II-2- Variable quantitative
+23
+Exemple: Variable quantitative discrète
+Tableau: Série statistique du nombre d’enfants pour n=  20 familles
+
+===== PAGE 24 =====
+24
+Tableau: Distribution statistique du nombre d’enfants pour n= 20 familles
+
+===== PAGE 25 =====
+25
+Exemple: Variable quantitative continue
+Soit une série brute de 60 valeurs du CA, d’une entreprise (en 1000 dhs)
+
+
+===== PAGE 26 =====
+26
+
+
+===== PAGE 27 =====
+27
+!
+
+===== PAGE 28 =====
+28
+!
+
+
+===== PAGE 29 =====
+29
+
+
+===== PAGE 30 =====
+D’une manière générale, l’établissement du tableau 
+statistique, pour un caractère continue, nécessite de 
+définir le nombre de données et donc l’amplitude 
+associé à chaque classe ou intervalles de classe: 
+30
+• Divers formules empiriques permettent d’établir le 
+nombre de classes pour un nombre d’unités 
+d’observations.
+
+===== PAGE 31 =====
+soient  k   le nombre de classe   et       a     l’amplitude de la classe
+            et          sont respectivement la plus grande et la plus petite 
+valeur de   X  dans la série statistique. 
+31
+maxX
+minX
+Deux formules empiriques pour construire le nombre de classes k: 
+Formules de STURGE: 
+Formules de Yule: 
+k
+XXa minmax −=
+Amplitude de chaque  classe i
+Centre d’une classe 
+Application sur les 60 CA d’une entreprise  
+
+===== PAGE 32 =====
+III- Représentations graphiques
+III-1- Caractère qualitatif
+Les tableaux statistiques pour les variables qualitatifs 
+peuvent être représentés par:
+- un diagramme en barres;
+- un diagramme en  bande (tuyaux d’orgues);  
+La hauteur des barres ou des bandes sont proportionnelle à 
+l’effectif (ou fréquence relative) de la modalité.
+- Un diagramme circulaire (diagramme en secteur ou 
+camembert). Le principe est de représenter des aires 
+proportionnelles  aux fréquences relatives de la variable 
+statistique, avec :
+i
+360= ii f
+32
+
+===== PAGE 33 =====
+33
+Exemple: Variable qualitative nominale
+C 9 0,45
+M 7 0,35
+D 2 0,1
+V 2 0,1
+Total
+Tableau: Distribution statistique de l’état civil de 20 employés de la DP du HCP 
+
+
+===== PAGE 34 =====
+34
+Exemple: Variable qualitative ordinale
+Tableau: Distribution statistique du dernier diplôme des 30 employés  
+
+
+===== PAGE 35 =====
+III-2- Caractère quantitatif
+• Pour le caractère quantitatif discret :
+ - un diagramme en barres;
+ - un diagramme en  bande (tuyaux d’orgues);  
+• Pour le caractère quantitatif continu:
+ - L’histogramme : est l’ensemble des rectangles 
+juxtaposés ayant pour base les segments [Xi-1,Xi[. 
+On complète pour le caractère discret et continu par:
+ - Le polygone des fréquences  absolues ou 
+relatives.
+ - La courbe cumulative croissante où 
+décroissante:
+35
+
+===== PAGE 36 =====
+✓Le cas discret: elle se présente sous la forme d’une courbe en 
+escalier:
+Supposons que le caractère X prend les valeurs distincts: 
+                           alors:
+36
+ 1,0: →IRF
+)(xFx →
+Ixxx  .......21
+    
+     si         1
+     si       
+        si         0
+)( 1
+1
+
+
+
+
+
+
+I
+Ii
+xx
+xxxF
+xx
+xF
+- Courbe cumulative croissante où décroissante:
+
+===== PAGE 37 =====
+37
+✓Cas continue:
+Supposons que le caractère X prend les valeurs distincts:
+                              , alors: 
+ 1,0: →IRF
+)(xFx →
+Ixxx  .......21
+    
+     si         1
+     si     
+..etc
+     si       
+       si       
+        si         0
+)(
+max
+11
+322
+211
+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+−−
+xx
+xxxF
+xxxF
+xxxF
+xx
+xF
+Iii
+
+===== PAGE 38 =====
+* Variable qualitatif discret: Nombre d’enfants pour les 
+20 familles enquêtées 
+38
+• Polygone des effectifs (ou des fréquences relatives) 
+
+===== PAGE 39 =====
+* Variable qualitatif discret: Nombre d’enfants pour les 20 familles enquêtées 
+39
+• Courbe cumulative croissante et décroissante des effectifs (ou des fréquences relatives)
+Fig: Courbe cumulative des fréquences relatives 
+croissantes du nombre d’enfants de n=20 familles
+Fréquences relatives cumulées croissantes
+85% des familles ont au plus deux 
+enfants par famille
+Effectifs cumulés décroissants
+Fréquences relatives cumulées décroissantes
+60% des familles ont au mois deux 
+enfants par famille
+Fig: Courbe cumulative des effectifs croissants du 
+nombre d’enfants de n=20 familles
+Tableau: Distribution statistique du nombre d’enfants pour n= 20 familles
+
+===== PAGE 40 =====
+* Variable qualitatif continue
+40
+Q2: Tracer Courbe cumulative croissante et décroissante des effectifs (ou des 
+fréquences relatives)
+Q1: Tracer le polygone des effectifs (ou des fréquences relatives) 
+Exercice d’application 3:
+  Soit une série brute de 60 valeurs du CA, d’une entreprise (en 1000 dhs)
+
+===== PAGE 41 =====
+Chap.2 :
+Caractéristiques de tendance centrale et de dispersion
+41
+
+===== PAGE 42 =====
+Mesures descriptives (caractéristiques) les plus couramment utilisées: 
+42
+Tendance centrale
+Position
+Dispersion
+• Mode 
+• Médiane 
+• Moyenne 
+- Arithmétique simple 
+• Quantiles 
+• Ecart interquartile 
+• Ecart-type 
+• Coefficient de variation 
+- Arithmétique pondérée -  Géométrique 
+- Quadratique 
+- Harmonique 
+
+===== PAGE 43 =====
+43
+I- Caractéristiques de tendances et de position
+I-1-Mode 
+• Le mode notée       d'une série est la valeur ou modalité qui revient le 
+plus fréquemment dans la série ou la distribution. Il peut ne pas exister; 
+ 
+0M• Une série statistique peut avoir un à deux modes ou plus, elle est dite bimodale ou 
+multimodale.
+I-1-1- Cas d’une série statistique 
+Exemple1  de la série 2
+I-1-2- Cas d’une distribution statistique: Variable qualitative 
+et  quantitative discrète 
+• Le mode correspond, dans le cas d’une distribution d’effectifs (fréquences relative), 
+à la valeur qui possède le (la) plus grand (grande) effectif (fréquence relative).
+Exemple3  de la série 2
+
+===== PAGE 44 =====
+44
+I-1-3- Cas d’une distribution statistique: Variable 
+quantitative continue 
+Exemple4  de la série 2
+• Le mode  se trouve dans la classe ayant le plus grand effectif (grande fréquence), 
+appelée classe modale.
+• Il se calcule sur l’histogramme
+Ainsi
+db
+bcaM ++=0
+
+===== PAGE 45 =====
+45
+I-2-Médiane 
+Exemple5  de la série 2
+I-2-1- Cas d’une série statistique: Variable quantitative discrète 
+• La médiane est la valeur, notée    , qui partage les éléments de la série statistique, 
+préalablement classés par ordre de valeur, croissant en deux groupes d’effectifs 
+égaux  (50%) 
+eM
+• Soit                      une série d’observations individuelles d’un caractère X. n est la 
+taille de l’échantillon:  
+On commence par trier les observations par ordre croissant 
+2
+1+= ne xM
+- Si n est impair,      est simplement la valeur de l’observation  qui se trouve au milieu:  
+eM
+- Si n est pair:         est comprise entre l’observation de rang n/2 et celle de rang
+                          On prend comme valeur de          la moyenne arithmétique simple
+                          des deux observations.    
+eM
+eM
+
+
+===== PAGE 46 =====
+46
+I-2-2- Cas d’une distribution statistique: Variable discrète 
+Pour déterminer la médiane, on raisonne en terme de fréquence relative cumulée 
+croissant (effectif cumulé croissant). 
+- Si n est impair:   
+tel que et 
+( et                                 ) 
+- Si n est pair:         est comprise entre l’observation de rang n/2 et celle de rang n/2 +1
+                          On prend comme valeur de          la moyenne arithmétique simple
+                          des deux observations.    
+eM
+eM
+
+
+===== PAGE 47 =====
+47
+I-2-3- Cas d’une distribution statistique: Variable continue 
+• La médiane se calcule en utilisant la fréquences cumulée croissante (des 
+effectif cumulé croissant);
+Théorème de Thalès:
+d
+c
+b
+a =
+3.0575.0
+3.05.0
+4951
+49
+−
+−=−
+−eM
+• Méthode 1: Il faut repérer quel segment coupe la droite horizontale 
+d'ordonnée 0.5(n/2), puis calculer la médiane par proportionnalité:
+455.50=eM
+Ainsi
+
+===== PAGE 48 =====
+48
+Avec
+En terme de fréquence  cumulée croissante: 
+Méthode 2: Chercher la classe comprenant la fréquence cumulée (effectif cumulé) 0,5 
+(n/2)= [0,3; 0,575[ (classe j)
+En terme d’effectif  cumulé croissant: 
+Amplitude la classe j;
+Valeur de la borne inférieure de la classe j;
+Fréquence cumulée (effectif cumulé) de la classe j-1;
+Fréquence relative (fréquence absolue) de la classe j 
+(contenant la fréquence cumulée (l’effectif cumulé) 
+0,5 (n/2)).
+
+===== PAGE 49 =====
+49
+I-3-Moyenne 
+I-3-1- Moyenne arithmétique simple 
+Définition: La moyenne arithmétique simple, qu'on appelle couramment moyenne, d'une 
+série de plusieurs observations est égale à la somme de toutes les observations divisées par 
+le nombre de ces observations. 
+• Cas d'une série statistique de n observations                                       :
+• Cas d’une distribution statistique: variable statistique discrète :
+• Cas d'une  distribution statistique: variable statistique continue groupée en classes  :
+Où 
+est le point central de la classe 
+Où 
+k est le nombre d'observations distinctes que peut prendre la variable  
+
+
+===== PAGE 50 =====
+50
+I-3-2- Moyenne arithmétique pondérée 
+• La moyenne arithmétique simple suppose que toutes les observations ont la même 
+importance, ce qui n'est pas toujours le cas. 
+• La moyenne arithmétique pondérée intervient dans le cas où les observations n’auraient 
+pas la même importance. 
+• Il s'agit d'associer à chaque observation un coefficient de pondération indiquant son 
+poids parmi les autres observations  
+Où 
+
+
+===== PAGE 51 =====
+51
+I-3-3- Moyenne géométrique 
+Définition: La moyenne géométrique,     ,est égal à la racine nième du produit de toutes les 
+observations. Elle est utilisée principalement lorsqu'on raisonne en taux (taux de croissance) 
+V oirdéfinition du taux de croissance  
+Ẍg = (x1×x2×….×xn)(1/n)
+I-3-4- Moyenne harmonique 
+• La moyenne harmonique est égale à l'inverse de la moyenne arithmétique des inverses 
+des observations;  
+• Son usage s'impose lorsque la variable statistique est un quotient (coût moyen, vitesse 
+moyenne, etc.)   
+
+
+===== PAGE 52 =====
+52
+• Cas d'une série statistique de n observations                                       :
+• Cas d’une distribution statistique: Variable statistique discrète :
+• Cas d'une distribution statistique: Variable statistique continue groupée en classes  :
+Où 
+est le point central de la classe 
+Où 
+k est le nombre d'observations distinctes que peut prendre la variable  
+
+
+===== PAGE 53 =====
+53
+I-3-5- Moyenne quadratique
+• Cas d'une série statistique de n observations                                       :
+• Cas d'une distribution statistique: variable statistique discrète :
+• Cas d’une distribution statistique: variable statistique continue groupée en classes  :
+Où 
+Ci est le point central de la classe 
+Où 
+k est le nombre d'observations distinctes que peut prendre la variable  
+D’une manière générale 
+
+===== PAGE 54 =====
+54
+I-3-Quantiles 
+• Le premier quartile et le troisième quartile d'une série statistique rangée 
+dans l'ordre croissant (x1, x2 ,…. xi , ....., xn) sont les nombres Q1 
+et Q3 définis de la façon suivante :
+ 
+ 
+I-3-1- Cas d’une série statistique: Variable quantitative discrète  
+• Si Me = Q2 est la médiane de cette série, Me partage la série la série (x1 , x2 , x3 , x4 , 
+....., xn) en deux séries de même effectif :
+• (x1 , x2 , x3 , x4 , ....., xp) et (xp+1 , xp+2 , xp+3 , xp+4 , ....., xn)
+• La première série contient les valeurs des observations inférieures ou égales à Q2
+• Les nombres Q1 et Q3 sont donc alors les médianes respectives de ces deux séries.
+• La seconde série contient les valeurs des observations supérieures ou égales à Q2
+• La caractéristique Q1 permet de dire que 25 % environ de la population 
+étudiée a une modalité inférieure à la Q1 et 75 % une modalité supérieure 
+à la Q1;
+• La caractéristique Q3 permet de dire que 75 % environ de la population 
+étudiée a une modalité inférieure à la Q3 et 25 % une modalité supérieure à 
+la Q3.
+➢ Définition par la médiane
+
+===== PAGE 55 =====
+55
+• si n/4 est un entier , le premier quartile Q1 est la valeur de l’observation de 
+rang n/4 et le troisième quartile Q3 est la valeur de l’ observation de rang 3n/4;
+➢ Définition directe
+• si n/4 n'est pas un entier, Q1 et Q3 sont respectivement la valeur de 
+l’observation de rang immédiatement supérieur à n/4 et 3n/4.
+I-3-2- Cas d’une distribution statistique: Variable continue 
+
+===== PAGE 56 =====
+56
+Quantile: Q1 Quantile: Q3 
+• Chercher la classe comprenant la 
+fréquence cumulée (effectif cumulé) 
+0,25 (classe j)
+• Chercher la classe comprenant la 
+fréquence cumulée (effectif cumulé) 
+0,75 (classe j)
+En termes de fréquence  cumulée croissante: 
+En terme d’effectif  cumulé croissant: 
+: Fréquence relative (fréquence 
+absolue) de la classe j (contenant 
+la fréquence cumulée (l’effectif 
+cumulé) 0,25 (n/4)).
+: Fréquence relative (fréquence 
+absolue) de la classe j (contenant la 
+fréquence cumulée (l’effectif cumulé) 
+0,75 (3n/4)).
+:  Amplitude la classe j;
+:  Valeur de la borne inférieure de la classe j;
+:  Fréquence cumulée (effectif cumulé) de la classe j-1;
+
+
+===== PAGE 57 =====
+57
+II- Caractéristiques de dispersion
+II-1- Ecart interquartile  
+• L'écart interquartile comprend 50% des observations celles qui sont les 
+plus proches ;
+• EQ est bien une mesure de dispersion, puisque plus les observations sont 
+concentrées, plus Q1 un et Q3 sont rapprochés et donc EQ est petite;     
+• EQ est la mesure la plus appropriée pour des distributions dissymétriques ;     
+• EQ s'interprète Comme suit : 50% des données du centre de la distribution 
+se situent dans l'intervalle EQ ;     
+• EQ est utilisée comme règle pour détecter les valeurs aberrantes 
+(TUKEY):
+Une donnée peut être appelée valeur aberrante si elle s'écarte d'une 
+distance d’au mois 1,5 EQ au dessus du 3ème quartile et en-dessous de 
+1èr quartile ;     
+
+===== PAGE 58 =====
+58
+II-2- Variance et écart type  
+II-2-1- Cas d’une serie statistique: Variable discrète 
+Où 
+II-2-2- Cas d’une distribution statistique: Variable discrète 
+Où 
+k est le nombre d'observations distinctes que peut prendre la variable  
+
+===== PAGE 59 =====
+59
+II-2-3- Cas d’une distribution statistique: Variable continue 
+Où 
+On appelle   
+Ecart type:  
+Coefficient de variation 
+(exprimé en % ) 
+
+
+===== PAGE 60 =====
+Exemple 15
+60
+On considère le tableau statistique de la répartition des dépenses journalières 
+de 30 ménages marocains:
+Dépenses 
+(10 dh)
+Nombre de ménages
+[0,5[ 3
+[5,10[ 6
+[10,15[ 12
+[15,20[ 6
+[20,25[ 3
+3. Tracer les courbes cumulatives croissante et décroissante des effectifs (ou des 
+fréquences relatives).
+2. Tracer le polygone des effectifs ( ou des fréquences relatives). 
+4. Calculer les caractéristiques de tendance centrale, position et de dispersions 
+de la distribution statistique. Interpréter vos résultats. 
+1. Présenter graphiquement les données du tableau statistique. 
+
+===== PAGE 61 =====
+Chap3 :
+Caractéristiques de formes
+61
+
+===== PAGE 62 =====
+L’objectif est d’avoir des informations sur la forme de la 
+distribution sans avoir à la tracer
+62
+Deux types d’indicateurs :
+ 
+• Symétrie (asymétrie) : skewnes;
+• Aplatissement : Kurtosis
+
+===== PAGE 63 =====
+I- Asymétrie d’une distribution
+Deux moyens existent pour repérer la symétrie (ou 
+asymétrie) d’une distribution.
+I-1- Par comparaison des caractéristiques de 
+tendances centrales 
+Ayant les valeurs du Mode, de la Médiane et de la 
+Moyenne, on peut deviner l’allure d’une distribution:
+ 
+63
+
+===== PAGE 64 =====
+Distribution symétrique (Gaussienne)
+Mode = Médiane =Moyenne arithmétique
+X frequences
+80 3
+85 4
+90 5
+95 6
+100 7
+105 6
+110 5
+115 4
+120 3
+Fréquences
+0
+1
+2
+3
+4
+5
+6
+7
+8
+80 85 90 95 100 105 110 115 120
+64
+absoluesPolygone
+
+===== PAGE 65 =====
+Distribution asymétrique négative (étalée  vers la  gauche)
+Mode > Médiane > Moyenne arithmétique
+Fréquences
+2500 3
+5000 2
+7500 4
+10000 7
+12500 2
+Fréquences
+0
+1
+2
+3
+4
+5
+6
+7
+8
+2500 5000 7500 10000 12500
+65
+absoluesPolygone
+
+===== PAGE 66 =====
+Distribution asymétrique positive (étalée  vers la droite)
+Mode < Médiane < Moyenne arithmétique
+Fréquences
+200 14
+500 19
+800 10
+1100 12
+1400 10
+1700 4
+2000 2
+0
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+200 500 800 1100 1400 1700 2000
+66
+
+===== PAGE 67 =====
+II-2- Par un calcul des coefficients d’asymétrie
+)()(
+)()(
+13
+13
+QMMQ
+QMMQA
+ee
+ee
+y
+−+−
+−−−=
+0=yA
+0yA
+0yA
+67
+II-2-1 Coefficient de Yule
+Le coefficient d’asymétrie de Yule est basé sur les écarts des 
+quartiles. Il s’écrit :
+• Si                      la distribution est  symétrique;
+• Si                     la distribution est asymétrique étalée 
+vers la droite;
+• Si                     la distribution est asymétrique étalée 
+vers la gauche.
+
+===== PAGE 68 =====
+II-2-2 Coefficient de Pearson
+0=PA
+0PA
+0PA
+68
+Le coefficient de Person est basé sur les écarts entre 
+moyennes et modes. Il s’écrit:
+• Si                      la distribution est  symétrique;
+• Si                     la distribution est asymétrique étalée 
+vers la droite;
+• Si                     la distribution est asymétrique étalée 
+vers la gauche.
+
+===== PAGE 69 =====
+Moments centrés
+• Le moment centré d’ordre k est égale à la moyenne 
+arithmétique des puissances d’ordre k des écarts 
+)( Xxi −
+10 0 == k
+01 1 == k
+Vk == 22 
+69
+II-2-3 Coefficient de Fisher:
+• Si                                                            ;
+• Si                                                             .
+• Si                                                          ;
+
+
+===== PAGE 70 =====
+Fisher utilise la notion de moment centré. Il s’écrit:  
+2/3
+2
+3
+1
+
+ =
+02 
+01 =
+01 
+01 
+70
+Avec 
+• Si                      la distribution est  symétrique;
+• Si                     la distribution est asymétrique étalée 
+vers la droite;
+• Si                     la distribution est asymétrique étalée 
+vers la gauche.
+
+===== PAGE 71 =====
+II- Aplatissement d’une distribution
+Définition 
+• Une distribution est dite 
+mésokurtique si elle 
+est normale;
+• Une distribution est dite 
+leptokurtique si elle est 
+moins aplatie que  la 
+distribution normale 
+• Une distribution est dite 
+platikurtique si elle est 
+aplatie.
+ 
+Terminologie adoptée vient du grec:
+"kurtosis"  :  signifie bosse 
+"mesos "   : signifie  normale
+"leptos "    : signifie aigüe 
+"platus  "   : signifie large 
+71
+Les coefficients d’aplatissement mesure l’importance des extrémités 
+de la distribution, la référence prise est la distribution normale.
+
+
+===== PAGE 72 =====
+II-1 Coefficient d’aplatissement de Fisher
+32
+2
+4
+2 −= 
+
+02 =
+02 
+02 
+02 
+72
+Avec 
+• Si                      la distribution est mesokurtique;
+• Si                      la distribution est leptokurtique;
+• Si                      la distribution est platikurtique.
+
+===== PAGE 73 =====
+II-2 Coefficient d’aplatissement de Pearson
+2
+2
+4
+2
+
+ =
+32 =
+32 
+32 
+73
+02 
+Avec 
+• Si                      la distribution est mesokurtique;
+• Si                      la distribution est leptokurtique;
+• Si                      la distribution est platikurtique.
+
+===== PAGE 74 =====
+Exemple 16
+74
+On considère le tableau statistique de la répartition des dépenses journalières de 30 ménages marocains:
+Dépenses 
+(10 dh)
+Nombre de ménages
+[0,5[ 3
+[5,10[ 6
+[10,15[ 12
+[15,20[ 6
+[20,25[ 3
+Pour la distribution du chiffre d'affaires, calculer
+1- les caractéristiques de tendance centrale, position et de dispersion. Interpréter vos résultats.
+2- Les caractéristiques de forme en utilisant celles de tendance centrale et le coefficient de Fisher. 
+Que pouvez vous conclure?
+3 - Les caractéristiques d’aplatissement, en utilisant le coefficient de Pearson. Que pouvez vous 
+conclure?
+ 
+Calculer pour cette distribution, en utilisant les coefficients de Pearson et Fisher: 
+1- Les caractéristiques de forme. Que pouvez vous conclure?
+2- Les caractéristiques d’aplatissement. Que pouvez vous conclure?
+Exemple 17
+
+===== PAGE 75 =====
+III- Autres indicateurs statistiques unidimensionnels
+III- 1- Taux de croissance global & Taux de 
+croissance annuel moyen
+III-1- Taux de croissance global 
+Définition: Le taux de croissance global, noté τg , d’une grandeur 
+G à l’instant t en n années est définie par:
+ 
+75
+1
+0
+−=
+t
+t
+g
+G
+G
+n
+
+  
+Avec      Gt0 est la valeur de G à l’instant t0 
+et
+ Gtn est la valeur de G à l’instant  tn
+- Si le résultat est positif, on a un taux de croissance pour une 
+hausse;
+- Si le résultat est négatif, on a un taux de décroissance pour une 
+baisse.  
+
+===== PAGE 76 =====
+Exemple18:
+Quel est le taux de croissance global d’un service en ligne qui est 
+passé de 5000 connexions en 2016 à 15000 en 2020?
+Exemple 19: Une grandeur G a subi une hausse de 15% suivie 
+d’une hausse de 30% en deux ans.
+Calculer le taux de croissance global de la grandeur G.
+76
+
+===== PAGE 77 =====
+Solution2:
+On a :
+  
+et     
+  G2=? et G1=?:
+Remarque 1: 
+• Augmenter un nombre Ni de n%, c’est multiplier ce nombre par: 
+• Diminuer un nombre Ni de n%, c’est multiplier ce nombre par: 
+1
+0
+2 −= G
+G
+g
+2
+%30
+1
+%15
+0 GGG ⎯⎯ →⎯⎯⎯ →⎯ 
+)1001( nNN if +=
+77
+( )f
+n
+i NN ⎯⎯ →⎯ %
+)1001( nNN if −=
+( )f
+n
+i NN ⎯⎯ →⎯ %
+Remarque 2: L’approximation par l’addition ou par soustraction 
+pour les pourcentages conduit à des erreurs de jugement. 
+
+===== PAGE 78 =====
+III-1-2 Taux de croissance annuel moyen
+Définition: Le taux de croissance annuel moyen, noté τm, d’une 
+grandeur G à l’instant t en n années est définie par:
+1
+0
+−= n
+t
+t
+m
+G
+G
+n
+
+78
+Exemple 20: La production scientifique (P) d’un département X 
+s’est accrue successivement en 3 ans de 5%, 10%  et de 6%.
+Calculer le taux de croissance global et le taux de croissance 
+annuel moyen de P.
+
+===== PAGE 79 =====
+79
+III- 1- Indices statistiques simples et synthétiques
+• Un indice statistique est un nombre qui permet de mesurer l'évolution 
+d'une grandeur dans le temps ou dans l'espace;
+• Comme pour toute étude comparative, on se fixe une référence. Dans 
+le cas des indices la date (ou lieu) de référence est appelé base 
+d’indice. 
+• Exemple 21: composition du chiffre d'affaires (CA) relatif aux 3 
+produits A, B et C sur trois ans 
+ 
+
+
+===== PAGE 80 =====
+On distingue Les indices simples et les indices synthétiques 
+III-1- Indices statistique simples (élémentaires)
+Définition: soit G autant une grandeur mesurable aux temps t0 et 
+t1. G0 (resp.G1) sont les valeurs de G à l’instant t0 (resp t1). 
+L’indice élémentaire noté, It1/t0, à l’instant t1, base 100 en t0, est 
+définie par:
+80
+
+
+===== PAGE 81 =====
+Remarque:
+1-  L’indice n’a pas d’unité, il permet de réaliser des 
+comparaisons dans le temps
+2- En terme d’évaluation en %, un indice s’interprète toujours par 
+rapport à 100. 
+  - Calculer un indice « base 100 » c’est par définition fixer la 
+valeur de départ à 100 et regarder comment elle évolue. Ainsi:
+•   Si la valeur d’arrivée est inferieur à 100 (80-100) donc 
+on a une diminution (de la variable étudiée) de 20%;
+•        Si la valeur d’arrivée est supérieure à 100 (120-100)         
+donc on a une augmentation (de la variable étudiée) de 
+20%
+81
+
+===== PAGE 82 =====
+Propriétés: 
+Un indice doit être en principe:
+• Identique :
+82
+• Réversible :
+• Circulaire :
+
+
+===== PAGE 83 =====
+• Exemple 21: 
+Composition du chiffre d'affaires (CA) relatif aux 3 produits A, B et C sur trois ans.
+Notons que : CA=Prix (P) × Quantité (Q) 
+ 
